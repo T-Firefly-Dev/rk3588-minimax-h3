@@ -164,7 +164,29 @@ bash /userdata/ssd/houmo/src-env/hlievllm_install.sh \
 
 ## Results
 
-See [RK3588 AIBOX DUO Supports MiniMax H3 Video Generation](https://forum.t-firefly.com/t/topic/17677)
+### Panda Eating Bamboo
+
+ComfyUI Workflow:
+
+![](./res/panda.png)
+
+Output Result:
+
+![](./res/panda.gif)
+
+### Robot Flying Over the Oriental Pearl Tower
+
+ComfyUI Workflow:
+
+![](./res/oriental_pearl_tower.png)
+
+Output Result:
+
+![](./res/oriental_pearl_tower.gif)
+
+---
+
+You can also refer to: [RK3588 AIBOX DUO Supports MiniMax H3 Video Generation](https://forum.t-firefly.com/t/topic/17677)
 
 ## References
 

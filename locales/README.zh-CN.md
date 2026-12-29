@@ -169,8 +169,29 @@ bash /userdata/ssd/houmo/src-env/hlievllm_install.sh \
 
 ## 实际效果
 
-可以参考：[RK3588 AIBOX DUO 支持 MiniMax H3 视频生成](https://forum.t-firefly.com/t/topic/17677)
+### 熊猫吃竹子
 
+ComfyUI 工作流：
+
+![](../res/panda.png)
+
+出片效果：
+
+![](../res/panda.gif)
+
+### 图片机器人从东方明珠上空飞过
+
+ComfyUI 工作流：
+
+![](../res/oriental_pearl_tower.png)
+
+出片效果：
+
+![](../res/oriental_pearl_tower.gif)
+
+---
+
+也可以参考：[RK3588 AIBOX DUO 支持 MiniMax H3 视频生成](https://forum.t-firefly.com/t/topic/17677)
 
 ## 参考资料
 
